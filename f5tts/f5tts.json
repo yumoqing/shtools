@@ -1,0 +1,10 @@
+{
+	"home":"/data/f5tts",
+	"user":"f5tts",
+	"passwd":"xxxxx",
+	"modelpath":"/share/models/SWivid/F5-TTS/F5TTS_Base",
+	"device":"cuda",
+	"port":8101,
+	"ws_port":8102,
+	"gpucnt":8
+}

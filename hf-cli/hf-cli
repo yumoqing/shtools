@@ -1,0 +1,3 @@
+#!/usr/bin/bash
+
+nohup ~/py3/bin/huggingface-cli download --resume-download $1 --local-dir ~/models/$1 > ~/logs/$$.log &

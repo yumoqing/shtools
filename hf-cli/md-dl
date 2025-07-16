@@ -1,0 +1,9 @@
+#!/d/ymq/py3/bin/python
+
+import sys
+import os
+from modelscope.hub.snapshot_download import snapshot_download
+home=os.environ['HOME']
+path = sys.argv[1]
+snapshot_download(path, cache_dir=f'{home}/models')
+

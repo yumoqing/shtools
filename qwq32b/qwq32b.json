@@ -1,0 +1,9 @@
+{
+	"home":"/data/vllm",
+	"user":"vllm",
+	"passwd":"xxx",
+	"modelpath":"/share/models/QwQ-32B",
+	"modelname":"qwq:32b",
+	"port":8100,
+	"gpucnt":8
+}
